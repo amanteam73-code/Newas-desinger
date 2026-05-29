@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Urbanist:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&family=Sora:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Urbanist", "Sora", "Poppins", sans-serif;
+  --font-display: "Montserrat", "Urbanist", sans-serif;
+  --color-accent-gold: #D4AF37;
+  --color-accent-pink: #FF007F;
+  --color-accent-cyan: #00F5FF;
+  --color-surface-card: #111111;
+  --color-glass-bg: rgba(255, 255, 255, 0.03);
+  --color-glass-border: rgba(255, 255, 255, 0.1);
+  --color-text-dim: rgba(255, 255, 255, 0.6);
+}
+
+/* Custom elite subtle scroll bar matching the matte-dark colors */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1c1c1c;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2c2c2c;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #050505;
+}
+
+/* Glowing ambiance effects from the Artistic Flair spec */
+.bg-glow {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  filter: blur(120px);
+  z-index: 0;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+.glow-1 {
+  background: #FF007F;
+}
+
+.glow-2 {
+  background: #00F5FF;
+}
+
+/* Partner badge glow and gradient border from Artistic Flair spec */
+.partner-badge-glow {
+  box-shadow: 0 0 20px rgba(0, 245, 255, 0.15);
+}
+
+/* Spinning slow animated class for gradient borders */
+@keyframes spin-slow {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 8s linear infinite;
+}
+
